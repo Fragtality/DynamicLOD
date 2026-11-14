@@ -1,6 +1,15 @@
 # Changelog
 
 
+## v0.4.7
+
+### App
+- Updated .NET Packages and SimConnect DLLs
+
+### Installer
+- Set .NET 10.0.15 as Target
+
+<br/><br/>
 ## v0.4.6
 
 ### App
