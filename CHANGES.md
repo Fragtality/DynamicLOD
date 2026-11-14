@@ -1,5 +1,5 @@
 ### App
-- Updated .NET Packages
+- Updated .NET Packages and SimConnect DLLs
 
 ### Installer
-- Set .NET 10.0.14 as Target
+- Set .NET 10.0.15 as Target
